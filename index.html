@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>To-Do List</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Heading -->
+        <div class="header">
+
+            <h1>To-Do List</h1>
+
+            <!-- Dark Mode Toggle -->
+            <label class="switch">
+
+                <input type="checkbox" id="themeToggle">
+
+                <span class="slider"></span>
+
+            </label>
+
+        </div>
+
+        <p class="sub-heading">
+            Daily Tasks
+        </p>
+
+        <!-- Search -->
+        <div class="search-box">
+
+            <input type="text" id="search" placeholder="Search">
+
+            <button id="searchBtn">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+            </button>
+
+        </div>
+
+        <!-- Table -->
+
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th>Task Name</th>
+
+                    <th>Status</th>
+
+                    <th class="action-column">Actions</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="taskTable">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <!-- Floating Add Button -->
+
+    <button id="addBtn">
+
+        <i class="fa-solid fa-plus"></i>
+
+    </button>
+
+    <!-- Add/Edit Popup -->
+
+    <div class="popup hidden" id="popup">
+
+        <div class="popup-box">
+
+            <h2 id="popupTitle">
+                Add Task
+            </h2>
+
+            <input type="text" id="taskInput" placeholder="Enter task">
+
+            <select id="statusInput">
+
+                <option value="Not Done">
+                    Not Done
+                </option>
+
+                <option value="Done">
+                    Done
+                </option>
+
+            </select>
+
+            <div class="popup-buttons">
+
+                <button id="saveTask">
+
+                    Save
+
+                </button>
+
+                <button id="cancelTask">
+
+                    Cancel
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>
